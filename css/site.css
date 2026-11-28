@@ -359,6 +359,19 @@ html[data-lang="en"] .langnote{display:none}
 .music .gallery{padding-top:4px}
 .music .gallery figure.tall img{object-position:50% 35%}
 .music .keys+div .thanks{margin-top:12px}
+.music .setnote{font-size:.9rem;color:var(--soft);margin-top:-4px}
+.music .prose .pair.trio video{aspect-ratio:9/16;object-fit:cover}
+/* the Lausanne setlist */
+.setfig{max-width:44rem;margin:8px 0}
+.setlist{list-style:none;counter-reset:song;margin:0;padding:clamp(16px,3vw,24px);background:var(--mask-deep);border-radius:6px;columns:2 17rem;column-gap:28px}
+.setlist li{counter-increment:song;break-inside:avoid;display:grid;grid-template-columns:2.2em 1fr;padding:6px 0;border-bottom:1px solid #1E5444}
+.setlist li::before{content:counter(song);grid-row:span 2;font:700 .95rem/1.4 var(--display);color:#E0A552;font-variant-numeric:tabular-nums}
+.setlist b{font:650 1rem/1.3 var(--display);color:#E6F5EE}
+.setlist span{font-size:.85rem;color:#9FB7AA}
+/* three portrait items side by side (two clips and an uncropped photo) */
+.music .prose .pair.trio{grid-template-columns:repeat(3,1fr)}
+.music .prose .pair.trio img{aspect-ratio:auto;height:auto;border-radius:4px}
+@media (max-width:560px){.music .prose .pair.trio{grid-template-columns:1fr 1fr}}
 /* the chord sheet */
 .chordfig{max-width:60rem}
 .chords{background:var(--mask-deep);border-radius:6px;padding:clamp(16px,3vw,28px);display:grid;gap:20px}
